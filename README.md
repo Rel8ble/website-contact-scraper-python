@@ -28,7 +28,7 @@ run = client.actor("rel8ble/website-contact-extractor").call(run_input={
     "maxPagesPerWebsite": 6,
 })
 
-for site in client.dataset(run["defaultDatasetId"]).iterate_items():
+for site in client.dataset(run.default_dataset_id).iterate_items():
     print(site["domain"], site.get("email"), site.get("phone"), site.get("linkedin"))
 ```
 
