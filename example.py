@@ -42,7 +42,7 @@ def main():
         "scanTextForPhones": True,
         "onlySameDomainEmails": False,
     })
-    rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    rows = list(client.dataset(run.default_dataset_id).iterate_items())
 
     ok = [r for r in rows if r.get("status") == "ok"]
     failed = [r for r in rows if r.get("status") != "ok"]
