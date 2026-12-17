@@ -15,7 +15,7 @@ A website email extractor, phone number finder and social link scraper for B2B l
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
